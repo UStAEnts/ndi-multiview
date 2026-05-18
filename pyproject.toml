@@ -1,0 +1,21 @@
+[project]
+name = "ndiview"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Zoe Nickson",email = "mjn6@st-andrews.ac.uk"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "cyndilib (>=0.1.1,<0.2.0)",
+    "pyqt6 (>=6.11.0,<7.0.0)",
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+ndiview = 'ndiview.__main__:main' 
